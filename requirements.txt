@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+matplotlib
+# Optional/commercial dependency for exact mathematical validation only:
+# gurobipy

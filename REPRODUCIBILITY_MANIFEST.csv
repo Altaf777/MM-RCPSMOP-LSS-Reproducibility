@@ -1,0 +1,11 @@
+manuscript_component,repository_evidence
+Exact mathematical validation,validation/revised_exact_validation_from_original_instance.py
+Exact validation headline Pareto points,validation/expected_exact_pareto_front.csv
+NSGA-II implementation,code/Mm_rcpsmop_nsga2_fairhv.py
+MOGWO implementation,code/Mm_rcpsmop_mogwo_fairhv.py
+Performance metrics,code/mm_rcpsmop_metrics_fair.py
+Parameter tuning,scripts/taguchi_hv_fair_budget.py; results/tuning/
+Final 19-instance comparison,scripts/final_fair_comparison_runner.py; results/final_comparison/
+Statistical tests,results/final_comparison/paired_wilcoxon_by_instance.csv; results/final_comparison/overall_paired_wilcoxon_instance_means.csv
+Sensitivity analysis,scripts/sensitivity_experiment_runner.py; results/sensitivity/
+Comparison figures,results/figures/
