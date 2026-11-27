@@ -48,7 +48,7 @@ execution_periods = list(range(H))
 # Manuscript validation bound.
 # This is treated explicitly as an author-imposed validation deadline,
 # not as the planning horizon.
-DD = 31
+DD = 40
 
 
 # =============================================================================
